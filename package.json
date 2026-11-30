@@ -15,12 +15,12 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@sentry/nextjs": "^11.17.0",
+    "@sentry/nextjs": "^11.19.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.97.0",
     "@tanstack/react-query": "^5.108.2",
     "@vercel/analytics": "^2.0.1",
-    "headroom-ai": "^0.44.0",
+    "headroom-ai": "^0.45.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-day-picker": "^9.13.2",
@@ -50,7 +50,7 @@
     "prettier": "^3.10.1",
     "tailwindcss": "^4",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
