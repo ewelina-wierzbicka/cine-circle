@@ -77,7 +77,7 @@ jobs:
           rm -rf "$RUNNER_TEMP/backup"
           ls -lh "$RUNNER_TEMP"/backup-*.tar.gz.age
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: supabase-backup-${{ github.run_id }}
           path: ${{ runner.temp }}/backup-*.tar.gz.age
