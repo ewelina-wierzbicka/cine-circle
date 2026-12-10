@@ -14,6 +14,8 @@ export const SITE_TITLE = `${SITE_NAME} — Track the movies and series you watc
 export const SITE_DESCRIPTION =
   'MidnightFrame is a free, private movie and TV tracker. Log what you watch, rate it out of ten, and keep everything in one collection.';
 
+export const THEME_COLOR = '#0d0d10';
+
 export const STATIC_PAGE_LAST_MODIFIED = '2026-11-21T00:00:00.000Z';
 
 export function absoluteUrl(path: string): string {
