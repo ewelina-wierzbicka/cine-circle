@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { SITE_DESCRIPTION, SITE_NAME } from '@/lib/seo';
+import { SITE_DESCRIPTION, SITE_NAME, THEME_COLOR } from '@/lib/seo';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
@@ -11,8 +11,8 @@ export default function manifest(): MetadataRoute.Manifest {
     scope: '/',
     display: 'standalone',
     orientation: 'portrait',
-    background_color: '#0d0d10',
-    theme_color: '#0d0d10',
+    background_color: THEME_COLOR,
+    theme_color: THEME_COLOR,
     categories: ['entertainment', 'lifestyle'],
     icons: [
       {
