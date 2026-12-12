@@ -107,7 +107,6 @@ export default function DatePicker({
             selected={selected}
             onSelect={handleDateSelect}
             classNames={{
-              nav_button: 'color-accent',
               chevron: 'fill-accent',
             }}
             disabled={{ after: new Date() }}
