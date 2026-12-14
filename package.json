@@ -15,13 +15,13 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@sentry/nextjs": "^11.23.0",
+    "@sentry/nextjs": "^11.26.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "@tanstack/react-query": "^5.108.6",
     "@vercel/analytics": "^2.0.1",
-    "headroom-ai": "^0.45.0",
-    "next": "16.5.0",
+    "headroom-ai": "^0.46.0",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-day-picker": "^10.0.2",
     "react-dom": "19.3.1",
@@ -31,7 +31,7 @@
     "use-debounce": "^10.1.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4",
     "@tanstack/eslint-plugin-query": "^5.108.6",
     "@testing-library/jest-dom": "^8.0.0",
@@ -42,10 +42,10 @@
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10",
-    "eslint-config-next": "16.5.0",
+    "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "^10.1.9",
     "husky": "^9.1.7",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4",
