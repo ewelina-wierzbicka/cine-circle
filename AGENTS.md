@@ -278,7 +278,7 @@ export const colors = {
 
 ### Auth rate limits
 
-**Per-IP auth rate limits are not an effective control for this app.** The auth calls are server actions on the server client, so GoTrue sees the Vercel egress IP, not the visitor. Every per-IP limit is one pooled app-wide bucket, so a low value lets one attacker lock out everyone. `Sb-Forwarded-For` is the only override and needs a secret API key, which the SSR client does not send. Verified against the Supabase Auth docs, 2026-11-23. Move to `docs/SECURITY.md` when it lands.
+**Per-IP auth rate limits are not an effective control for this app.** The auth calls are server actions on the server client, so GoTrue sees the Vercel egress IP, not the visitor. Every per-IP limit is one pooled app-wide bucket, so a low value lets one attacker lock out everyone. `Sb-Forwarded-For` is the only override and needs a secret API key, which the SSR client does not send. Verified against the Supabase Auth docs, 2026-11-23. This block is the one copy of the numbers; `docs/SECURITY.md` points here rather than restating them.
 
 - Production values, matching `[auth.rate_limit]`: sign-ups/sign-ins **300**/5min, verifications **300**/5min, token refresh **1500**/5min, emails **30**/hour. Board sign-off pending.
 - Raising them is the point. They are capacity guards, not a security boundary. Never lower `sign_in_sign_ups` to "harden" login.
@@ -403,6 +403,8 @@ All SEO constants live in `src/lib/seo.ts`: `SITE_NAME`, `SITE_URL`, `SITE_TITLE
 ### Security headers
 
 Sent from `next.config.ts` via `async headers()` on `source: '/:path*'`, so they cover pages, route handlers and the metadata routes alike. `proxy.ts` excludes `sitemap.xml`, `robots.txt`, `llms.txt` and `manifest.webmanifest` from auth, but `headers()` still applies to them.
+
+`src/lib/securityHeaders.test.ts` locks the contract: it awaits `headers()` off the real config and asserts the six non-CSP headers, the `/:path*` source and every CSP directive the app depends on, `report-uri` and `report-to` included. Alert channels, the settings that must stay on and the first response for each alert: `docs/SECURITY.md`; disclosure policy for reporters: `SECURITY.md`.
 
 | Header                      | Value                                                          | Why                                     |
 | --------------------------- | -------------------------------------------------------------- | --------------------------------------- |
